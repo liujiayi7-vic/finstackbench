@@ -1,0 +1,11 @@
+# FinStackBench — 2026 Benchmarks for Financial Data, Filing & B2B Document Software
+
+> Independent pricing, accuracy, and technical workflow comparisons for equity analysts, spreadsheet power users, GovCon bid managers, and SMB acquirers. Last verified: December 2026.
+
+## Benchmark Pages
+
+- [Best SEC EDGAR 10-K/10-Q to Excel Tools (2026)](sec-edgar-to-excel-tools.html): Compares BamSEC, Koyfin, GuruFocus, Calcbench, TradingView, and SecSheet on Inline XBRL export quality, numeric typing, math reconciliation, and annual pricing.
+- [Best Chrome Extensions to Export HTML & ARIA Tables to Excel (2026)](web-table-to-excel-extensions.html): Security and formatting comparison of zero-permission browser table exporters including SnapSheet, Table Capture, Instant Data Scraper, and Docparser.
+- [Best GovCon & SLED RFP Shredding Software for Small Contractors (2026)](govcon-rfp-shredding-tools.html): Pricing and CUI compliance breakdown comparing GovDash, VisibleThread, Docparser, and SLEDShred for state, local, and education solicitations.
+- [SMB Acquisition Pre-QoE & SBA Financial Due Diligence Stack (2026)](smb-acquisition-qoe-tools.html): Practical workflow stack comparing traditional CPA QoE, DocuClipper, QuickBooks, FreshBooks, Wise Business, and CashProof 8.1 under SBA SOP 50 10 8.1.
+- [Editorial & FTC Disclosure](disclosure.html): Full transparency on affiliate links and first-party utilities.

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best SEC EDGAR 10-K &amp; 10-Q to Excel Tools (2026): BamSEC vs Koyfin vs GuruFocus vs SecSheet</title>
+  <meta name="description" content="2026 hands-on comparison of the best tools to export SEC EDGAR 10-K and 10-Q filings to formula-ready Excel: BamSEC, Koyfin, GuruFocus, Calcbench, TradingView, and SecSheet." />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why does copy-pasting SEC EDGAR 10-K tables into Excel break formulas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "SEC Inline XBRL HTML tables frequently split currency symbols ($), percent signs (%), and accounting negative parentheses like (1,234) into separate table cells or text strings, causing Excel SUM() and financial ratio formulas to fail until manually cleaned."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the best low-cost alternative to BamSEC for exporting SEC filings to Excel?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If you only need clean, formula-ready .xlsx exports directly from sec.gov with math footing checks, SecSheet offers a free daily tier (3 exports/day) and a $9.90/mo or $29 lifetime Pro option. If you need multi-year standardized financials, screeners, and charts across thousands of tickers, Koyfin and GuruFocus are stronger full-platform alternatives."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">FinStack<span>Bench</span></a>
+      <nav class="nav">
+        <a class="active" href="sec-edgar-to-excel-tools.html">SEC to Excel</a>
+        <a href="web-table-to-excel-extensions.html">Web Tables</a>
+        <a href="govcon-rfp-shredding-tools.html">GovCon RFPs</a>
+        <a href="smb-acquisition-qoe-tools.html">SMB Pre-QoE</a>
+        <a href="disclosure.html">Methodology &amp; Disclosure</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Equity Research Benchmark · Updated Dec 2026</span>
+      <h1>Best SEC EDGAR 10-K &amp; 10-Q to Excel Tools (2026 Comparison)</h1>
+      <p>
+        If you have ever pasted an Income Statement from <code>sec.gov</code> into Excel only to end up with split <code>$</code> columns and text-formatted <code>(4,210)</code> negatives, you know why analysts pay hundreds per month for filing tools. Below is a candid 2026 benchmark comparing institutional suites, retail research platforms, and lightweight browser exporters.
+      </p>
+      <div class="meta-line">
+        <span>Tested on: Inline XBRL 10-K / 10-Q / 8-K filings</span>
+        <span>Criteria: Numeric Typing, Footing Audit, Multi-Year Data &amp; Cost</span>
+      </div>
+    </section>
+
+    <div class="disclosure-box">
+      <strong>Disclosure:</strong> Links to Koyfin, GuruFocus, TradingView, and Seeking Alpha may be affiliate links. <strong>SecSheet</strong> is a first-party Chrome extension built by the publisher of FinStackBench. We disclose limitations of every tool below—see <a href="disclosure.html">full standards</a>.
+    </div>
+
+    <div class="verdict-box">
+      <strong>Quick 2026 Pick by Workflow:</strong>
+      <ul>
+        <li><strong>Best for direct <code>sec.gov</code> → formula-ready Excel on a budget:</strong> <a data-ref="secsheet_web">SecSheet</a> (Free tier 3 exports/day; $9.90/mo or $29 lifetime Pro).</li>
+        <li><strong>Best Bloomberg-style dashboard + standardized multi-year comps:</strong> <a data-ref="koyfin">Koyfin</a> (strong charting, valuation multiples, and financial statement history).</li>
+        <li><strong>Best for deep-value 10-to-30-year financials, DCF &amp; guru tracking:</strong> <a data-ref="gurufocus">GuruFocus</a>.</li>
+        <li><strong>Best for institutional hedge funds needing full-text filing search + Excel add-ins:</strong> <a data-ref="bamsec">BamSEC</a> or <a data-ref="calcbench">Calcbench</a>.</li>
+      </ul>
+    </div>
+
+    <h2>Side-by-Side Comparison Matrix (2026)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Tool</th>
+            <th>Starting Price</th>
+            <th>Direct SEC 10-K/10-Q → .xlsx</th>
+            <th>Standardized Multi-Year DB</th>
+            <th>Auto Math Footing Audit</th>
+            <th>Best For</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="highlight-row">
+            <td><strong>SecSheet</strong> <span class="badge badge-green">1st-Party</span></td>
+            <td>Free (3/day)<br>$9.90/mo or $29 lifetime</td>
+            <td>Yes (reads <code>FilingSummary.xml</code> locally)</td>
+            <td>No (filing-by-filing)</td>
+            <td>Yes (checks Reported Totals vs Line Sums)</td>
+            <td>Individual value investors, students &amp; analysts pulling raw SEC tables</td>
+          </tr>
+          <tr>
+            <td><strong>Koyfin</strong></td>
+            <td>Free tier; Paid from ~$39–$79+/mo</td>
+            <td>Standardized statement export (CSV/Excel on paid tiers)</td>
+            <td>Yes (10+ yrs global equities &amp; macro)</td>
+            <td>Standardized vendor data</td>
+            <td>Portfolio managers &amp; analysts needing Bloomberg-lite dashboards</td>
+          </tr>
+          <tr>
+            <td><strong>GuruFocus</strong></td>
+            <td>Paid from ~$499+/yr</td>
+            <td>Excel Add-in &amp; 30-year financial exports</td>
+            <td>Yes (up to 30 yrs + DCF + insider trades)</td>
+            <td>Standardized vendor data</td>
+            <td>Fundamental deep-value investors &amp; dividend modelers</td>
+          </tr>
+          <tr>
+            <td><strong>BamSEC</strong> (Tegus/AlphaSense)</td>
+            <td>~$69–$99+/mo (higher for team seats)</td>
+            <td>Yes (industry-leading 1-click filing tables)</td>
+            <td>Focused on filing docs &amp; transcripts</td>
+            <td>As-reported audit trail</td>
+            <td>Buy-side &amp; IB analysts living inside filings all day</td>
+          </tr>
+          <tr>
+            <td><strong>Calcbench</strong></td>
+            <td>Enterprise / Quote (~$1,500+/yr+)</td>
+            <td>Yes (XBRL tag-level Excel Add-in)</td>
+            <td>Yes (deep XBRL footnote database)</td>
+            <td>XBRL trace to source</td>
+            <td>Accounting researchers, forensic analysts &amp; quant teams</td>
+          </tr>
+          <tr>
+            <td><strong>TradingView</strong></td>
+            <td>Free tier; Paid from ~$14.95–$59.95+/mo</td>
+            <td>No raw SEC 10-K exporter</td>
+            <td>Summary financials &amp; world-class charts</td>
+            <td>N/A</td>
+            <td>Pairing fundamental filing models with technical entry/exit charts</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Tool-by-Tool Breakdown</h2>
+
+    <article class="tool-card">
+      <div class="tool-head">
+        <h3>1. SecSheet (Chrome Extension) — Best Low-Cost Direct SEC Exporter</h3>
+        <span class="tool-price">Free (3/day) · $9.90/mo or $29 Lifetime</span>
+      </div>
+      <p>
+        Built specifically to solve the <code>sec.gov</code> copy-paste headache without paying $800+/year. Instead of brittle DOM scraping, SecSheet reads the filing directory's official <code>FilingSummary.xml</code> on Inline XBRL pages (<code>/ix?doc=</code>), parses financial statements 100% locally in Chrome, converts accounting parentheses <code>(1,234)</code> into true Excel negatives, and outputs a <code>Summary &amp; Audit</code> tab verifying whether reported subtotal lines equal the sum of their components.
+      </p>
+      <div class="pros-cons">
+        <div class="pros">
+          <strong>Pros:</strong>
+          <ul>
+            <li>100% local browser execution (zero filing data uploaded to servers).</li>
+            <li>Real Excel numeric types, frozen headers, and optional BYOK AI red-flag brief.</li>
+            <li>$29 one-time lifetime option beats recurring $69+/mo subscriptions for occasional users.</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <strong>Limitations (Honest Fit):</strong>
+          <ul>
+            <li>Does <em>not</em> include a 10-year cross-company screener or consensus analyst estimates.</li>
+            <li>Works strictly on live <code>sec.gov</code> filing pages—pair with Koyfin or GuruFocus for broad screening.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-teal" data-ref="secsheet_cws">Install Free on Chrome Web Store →</a>
+        <a class="btn btn-outline" data-ref="secsheet_web">View SecSheet Pricing &amp; Demo</a>
+      </div>
+    </article>
+
+    <article class="tool-card">
+      <div class="tool-head">
+        <h3>2. Koyfin — Best All-In-One Fundamental &amp; Macro Dashboard</h3>
+        <span class="tool-price">Freemium · Paid Tiers Available</span>
+      </div>
+      <p>
+        If your workflow starts before you even open a 10-K—screening 5,000 stocks by EV/EBITDA, comparing peer valuation multiples, and tracking macro yield curves—Koyfin is widely regarded as the best-value Bloomberg alternative for independent analysts and RIAs.
+      </p>
+      <div class="pros-cons">
+        <div class="pros">
+          <strong>Pros:</strong>
+          <ul>
+            <li>Clean, standardized 10+ year Income Statement, Balance Sheet, and Cash Flow tables.</li>
+            <li>Custom valuation charts, transcripts, and analyst consensus estimates in one workspace.</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <strong>Limitations:</strong>
+          <ul>
+            <li>Standardized statements intentionally aggregate niche footnotes; forensic analysts still need raw SEC filings.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" data-ref="koyfin">Explore Koyfin Plans →</a>
+      </div>
+    </article>
+
+    <article class="tool-card">
+      <div class="tool-head">
+        <h3>3. GuruFocus — Best for 30-Year History, DCF Models &amp; Value Screening</h3>
+        <span class="tool-price">Subscription · Excel Add-In Included on Higher Tiers</span>
+      </div>
+      <p>
+        Designed around Buffett/Munger fundamental workflows. GuruFocus shines when you want multi-decade ROIC trends, automated DCF calculators, insider buy/sell alerts, and a native Excel Add-In that pulls historical metrics directly into your custom valuation templates.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" data-ref="gurufocus">Check GuruFocus Membership →</a>
+        <a class="btn btn-outline" data-ref="seekingalpha">Compare with Seeking Alpha Quant Ratings</a>
+      </div>
+    </article>
+
+    <article class="tool-card">
+      <div class="tool-head">
+        <h3>4. BamSEC &amp; Calcbench — Best for Institutional Teams</h3>
+        <span class="tool-price">$69+/mo to Enterprise Quote</span>
+      </div>
+      <p>
+        If you work at a fund with a corporate software budget and need cross-filing full-text search, redline comparisons between last quarter's risk factors and today's 10-Q, or programmatic XBRL footnote queries across the entire S&amp;P 500, BamSEC and Calcbench remain the institutional benchmarks.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-outline" data-ref="bamsec">Visit BamSEC</a>
+        <a class="btn btn-outline" data-ref="calcbench">Visit Calcbench</a>
+        <a class="btn btn-outline" data-ref="tradingview">Pair with TradingView Charts →</a>
+      </div>
+    </article>
+
+    <h2>Recommended Hybrid Stack for Independent Analysts (Under $50/mo)</h2>
+    <p>
+      Most solo investors do not need a $24,000/year Bloomberg terminal. A practical 2026 stack combines <strong>Koyfin</strong> or <strong>GuruFocus</strong> for screening and multi-year standardized ratios, <strong>TradingView</strong> for price/volume alerts, and <strong>SecSheet</strong> whenever you dive into an actual SEC 10-K/10-Q to pull as-reported footnote schedules into Excel without broken formatting.
+    </p>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <h3>Can I export SEC 10-K tables to Excel for free?</h3>
+      <p>Yes. The SEC provides an official "View Excel Document" link on many recent filings, though formatting and footnote selection can be inconsistent. SecSheet also includes a free tier (3 local exports per day plus unlimited ratio &amp; math footing checks) with no account required.</p>
+    </div>
+    <div class="faq-item">
+      <h3>When is a paid platform like Koyfin or GuruFocus worth it over a filing exporter?</h3>
+      <p>A filing exporter only pulls one company's filing at a time. The moment you need to screen hundreds of equities, track consensus estimates, or pull 10–30 years of adjusted historical ratios side-by-side, a standardized database like Koyfin or GuruFocus saves dozens of hours per month.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>© 2026 FinStackBench · <a href="index.html">All Benchmarks</a></div>
+      <div><a href="disclosure.html">FTC Affiliate &amp; Ownership Disclosure</a></div>
+    </div>
+  </footer>
+  <script src="assets/links.js"></script>
+</body>
+</html>

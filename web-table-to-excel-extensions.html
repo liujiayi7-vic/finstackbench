@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Chrome Extensions to Export Web &amp; ARIA Tables to Excel (2026 Zero-Permission Audit)</title>
+  <meta name="description" content="Security and formatting audit of Chrome extensions that export HTML tables and React ARIA data grids to clean Excel (.xlsx) and Google Sheets without scary &lt;all_urls&gt; permissions." />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why do most Chrome table scrapers fail on modern React or dashboard tables?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Many legacy extensions only query classic HTML table tags. Modern SaaS dashboards and financial web apps render tables using div elements with ARIA attributes such as role=table or role=grid, which require an ARIA-aware table parser."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">FinStack<span>Bench</span></a>
+      <nav class="nav">
+        <a href="sec-edgar-to-excel-tools.html">SEC to Excel</a>
+        <a class="active" href="web-table-to-excel-extensions.html">Web Tables</a>
+        <a href="govcon-rfp-shredding-tools.html">GovCon RFPs</a>
+        <a href="smb-acquisition-qoe-tools.html">SMB Pre-QoE</a>
+        <a href="disclosure.html">Methodology &amp; Disclosure</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Browser Security &amp; Spreadsheet Audit · Dec 2026</span>
+      <h1>Best Chrome Extensions to Export HTML &amp; ARIA Web Tables to Excel (2026)</h1>
+      <p>
+        Corporate analysts, operations managers, and researchers regularly need to copy live pricing tables, government statistics, or SaaS dashboards into Excel or Google Sheets. Two problems ruin 90% of existing extensions: scary <code>"Read and change all your data on all websites"</code> permissions, and modern React ARIA grids that invisible scrapers completely miss.
+      </p>
+      <div class="meta-line">
+        <span>Focus: Manifest V3 Permissions, ARIA Grid Support &amp; Real Numeric Cleaning</span>
+      </div>
+    </section>
+
+    <div class="disclosure-box">
+      <strong>Disclosure:</strong> <strong>SnapSheet</strong> is a free first-party Chrome extension maintained by the FinStackBench publisher. Links to automated cloud document parsers like Docparser or DocuClipper may be affiliate links. See <a href="disclosure.html">full disclosure</a>.
+    </div>
+
+    <h2>2026 Comparison: Browser Exporters vs. Scheduled Cloud Parsers</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Tool / Method</th>
+            <th>Host Permissions Required</th>
+            <th>Modern ARIA Grids (<code>role="grid"</code>)</th>
+            <th>Cleans <code>($1,234)</code> &amp; <code>%</code> to Numbers</th>
+            <th>Pricing</th>
+            <th>Best Use Case</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="highlight-row">
+            <td><strong>SnapSheet</strong> <span class="badge badge-green">1st-Party · Free</span></td>
+            <td><code>activeTab</code> only (Zero <code>&lt;all_urls&gt;</code>)</td>
+            <td>Yes (HTML + ARIA grids)</td>
+            <td>Yes (Smart Numbers cleaner + multi-sheet <code>.xlsx</code>)</td>
+            <td>100% Free</td>
+            <td>Privacy-sensitive analysts exporting any live webpage table to Excel / Google Sheets / Markdown</td>
+          </tr>
+          <tr>
+            <td><strong>Excel "Get Data From Web"</strong></td>
+            <td>Built into Microsoft Excel</td>
+            <td>Poor (fails behind logins &amp; JS-rendered React tables)</td>
+            <td>Manual Power Query steps</td>
+            <td>Included with Excel</td>
+            <td>Static public Wikipedia / gov HTML tables without authentication</td>
+          </tr>
+          <tr>
+            <td><strong>Legacy Chrome Table Scrapers</strong></td>
+            <td>Often broad host permissions</td>
+            <td>Mixed (many only parse <code>&lt;table&gt;</code>)</td>
+            <td>Usually exports raw text strings</td>
+            <td>Freemium ($12–$49/yr for .xlsx)</td>
+            <td>Multi-page paginated scraping across e-commerce directories</td>
+          </tr>
+          <tr>
+            <td><strong>Docparser</strong> (Cloud Workflow)</td>
+            <td>Cloud API / Email / Upload</td>
+            <td>Designed for recurring PDF / invoice / email tables</td>
+            <td>Yes (structured rules + webhooks)</td>
+            <td>Paid from ~$39/mo</td>
+            <td>Teams automating recurring PDF/email table extraction into QuickBooks, Sheets, or Zapier</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>When to Use a Browser Extension vs. a Cloud Parser</h2>
+
+    <article class="tool-card">
+      <div class="tool-head">
+        <h3>1. SnapSheet — Best Zero-Permission Everyday Webpage Table Exporter</h3>
+        <span class="tool-price">100% Free · ~30 KB Local</span>
+      </div>
+      <p>
+        SnapSheet was engineered to solve the exact friction enterprise IT teams hate: zero background scripts, zero external network calls, and zero <code>&lt;all_urls&gt;</code> host permissions. It only reads the active tab when you click the toolbar icon, highlights detected HTML and React ARIA tables on hover, automatically merges split currency/percent columns, and generates multi-sheet <code>.xlsx</code> workbooks offline directly inside Chrome.
+      </p>
+      <div class="pros-cons">
+        <div class="pros">
+          <strong>Pros:</strong>
+          <ul>
+            <li>Works on authenticated internal dashboards (runs locally in your own session).</li>
+            <li>Exports 4 formats: multi-sheet <code>.xlsx</code>, UTF-8 CSV, 1-click Google Sheets TSV, and Markdown.</li>
+            <li>Preserves 4-digit years (<code>2026</code>) and ZIP codes while converting <code>($500)</code> to real numeric <code>-500</code>.</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <strong>Limitations:</strong>
+          <ul>
+            <li>Single-page active-tab tool—not built for automated multi-page crawling or scheduled scraping.</li>
+            <li>For SEC 10-K/10-Q filings specifically, use a dedicated XBRL parser like <a data-ref="secsheet_cws">SecSheet</a>.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-teal" data-ref="snapsheet_cws">Add SnapSheet Free on Chrome Web Store →</a>
+      </div>
+    </article>
+
+    <article class="tool-card">
+      <div class="tool-head">
+        <h3>2. Docparser &amp; DocuClipper — When Your Tables Are Trapped Inside PDFs</h3>
+        <span class="tool-price">Paid B2B SaaS · Recurring Automation</span>
+      </div>
+      <p>
+        A browser extension only helps when data lives on a webpage. If your bottleneck is hundreds of monthly vendor PDFs, bank statements, or purchase orders arriving by email, move to a dedicated document extraction pipeline:
+      </p>
+      <ul>
+        <li><strong><a data-ref="docparser">Docparser</a>:</strong> Best for recurring operational PDFs (invoices, shipping manifests, purchase orders) routed automatically into Google Sheets, Excel, or Zapier.</li>
+        <li><strong><a data-ref="docuclipper">DocuClipper</a>:</strong> Best specifically for multi-page bank statements and credit card PDFs needing direct QuickBooks / Xero import formatting.</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn-primary" data-ref="docparser">Try Docparser for PDF Automation →</a>
+        <a class="btn btn-outline" data-ref="docuclipper">Try DocuClipper for Bank Statements →</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>© 2026 FinStackBench · <a href="index.html">All Benchmarks</a></div>
+      <div><a href="disclosure.html">FTC Affiliate &amp; Ownership Disclosure</a></div>
+    </div>
+  </footer>
+  <script src="assets/links.js"></script>
+</body>
+</html>
