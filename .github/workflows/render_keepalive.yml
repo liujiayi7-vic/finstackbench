@@ -1,0 +1,16 @@
+name: Keep Render Services Warm
+
+on:
+  schedule:
+    - cron: '*/12 * * * *'
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping CashProof & SLEDShred to prevent Render Free cold-start sleep
+        run: |
+          curl -fsSL --max-time 60 -o /dev/null -w "cashproof=%{http_code} time=%{time_total}s\n" https://cashproof.liujiayi.org/ || true
+          curl -fsSL --max-time 60 -o /dev/null -w "sledshred=%{http_code} time=%{time_total}s\n" https://sledshred.liujiayi.org/ || true
+          curl -fsSL --max-time 30 -o /dev/null -w "secsheet=%{http_code} time=%{time_total}s\n" https://secsheet.liujiayi.org/ || true
