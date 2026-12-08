@@ -35,9 +35,9 @@ window.FINSTACK_LINKS = {
     url: "https://www.gurufocus.com/",
     sponsored: true,
   },
-  // TradingView: $10-$300+ bounty or recurring partner tier (PayPal payout)
+  // TradingView: up to $400 cash bounty per eligible referral (LIVE Affiliate ID 1177118)
   tradingview: {
-    url: "https://www.tradingview.com/",
+    url: "https://www.tradingview.com/?aff_id=1177118",
     sponsored: true,
   },
   // Koyfin: 10%-20% user discount + partner payout
