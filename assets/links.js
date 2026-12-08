@@ -30,9 +30,9 @@ window.FINSTACK_LINKS = {
   },
 
   // === 2. 高分佣海外财金/投研/B2B SaaS 联盟槽位（申请获批后直接替换此处 URL） ===
-  // GuruFocus: 20% Lifetime Recurring (PayPal payout)
+  // GuruFocus: 20% Lifetime Recurring + 10% client discount (LIVE affid=c2828d59aa6addfa86b49bf9b9dbefde)
   gurufocus: {
-    url: "https://www.gurufocus.com/",
+    url: "https://www.gurufocus.com/pricing?pmc=KRTPWMVXHJNQ425B&affid=c2828d59aa6addfa86b49bf9b9dbefde",
     sponsored: true,
   },
   // TradingView: up to $400 cash bounty per eligible referral (LIVE Affiliate ID 1177118)
