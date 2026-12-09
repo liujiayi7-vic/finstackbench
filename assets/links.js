@@ -109,7 +109,7 @@ document.addEventListener("DOMContentLoaded", function () {
   if (!document.querySelector('script[data-project="finstackbench"]')) {
     var b = document.createElement("script");
     b.defer = true;
-    b.src = "https://sledshred.liujiayi.org/api/t/beacon.js";
+    b.src = "https://secsheet-api.liujiayi.org/api/t/beacon.js";
     b.setAttribute("data-project", "finstackbench");
     document.head.appendChild(b);
   }
