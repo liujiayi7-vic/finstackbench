@@ -105,4 +105,12 @@ document.addEventListener("DOMContentLoaded", function () {
     el.setAttribute("target", "_blank");
     el.setAttribute("rel", cfg.sponsored ? "sponsored noopener noreferrer" : "noopener noreferrer");
   }
+  // Load lightweight 0-dollar first-party CTR beacon (tracks pageviews & data-ref outbound clicks; auto-skips bots & owner)
+  if (!document.querySelector('script[data-project="finstackbench"]')) {
+    var b = document.createElement("script");
+    b.defer = true;
+    b.src = "https://sledshred.liujiayi.org/api/t/beacon.js";
+    b.setAttribute("data-project", "finstackbench");
+    document.head.appendChild(b);
+  }
 });
